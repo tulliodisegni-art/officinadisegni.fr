@@ -36,7 +36,7 @@
   },
   {"@type": "FAQPage", "@id": "https://officinadisegni.fr/#faq", "mainEntity": [{"@type": "Question", "name": "Qu'est-ce qu'OFFICINA DISEGNI ?", "acceptedAnswer": {"@type": "Answer", "text": "OFFICINA DISEGNI est une micro-entreprise de Vincennes, créée par Tullio Disegni. Elle conçoit trois applications : Mijonote, Cozy Spots et Jobolino."}}, {"@type": "Question", "name": "Les applications sont-elles sur l'App Store et Google Play ?", "acceptedAnswer": {"@type": "Answer", "text": "Pas encore. Les trois applications sont en phase de test : sur iPhone, on les installe avec TestFlight, l'appli de test d'Apple ; sur Android, l'accès se fait sur demande par e-mail. Sur le web, elles s'ouvrent pour l'instant sur invitation."}}, {"@type": "Question", "name": "À quoi sert Mijonote ?", "acceptedAnswer": {"@type": "Answer", "text": "Mijonote est un carnet de recettes de famille. On prend en photo une recette ou on colle un lien, et la recette est recopiée et rangée dans le carnet. Mijonote peut aussi mettre les recettes en page dans un PDF, prêt à faire imprimer."}}, {"@type": "Question", "name": "À quoi sert Cozy Spots ?", "acceptedAnswer": {"@type": "Answer", "text": "Cozy Spots rassemble les bonnes adresses où sortir (restaurants, cafés, bars), triées par quartier et par envie. On y trouve aujourd'hui près de 800 adresses à Paris, et la liste grandit ailleurs."}}, {"@type": "Question", "name": "À quoi sert Jobolino ?", "acceptedAnswer": {"@type": "Answer", "text": "Jobolino aide à chercher un emploi : toutes les candidatures et les relances au même endroit, et, avec la formule Coach, un CV et une lettre de motivation adaptés à chaque offre."}}, {"@type": "Question", "name": "Les applications sont-elles gratuites ?", "acceptedAnswer": {"@type": "Answer", "text": "Pendant la phase de test, rien n'est payant. Ensuite, chaque application gardera une version gratuite, avec des limites, et proposera une formule payante facultative pour ceux qui veulent plus : Mijonote+ pour Mijonote, Coach pour Jobolino."}}, {"@type": "Question", "name": "Comment contacter OFFICINA DISEGNI ?", "acceptedAnswer": {"@type": "Answer", "text": "Par e-mail, à contact@officinadisegni.fr."}}]},
   {"@type": "SoftwareApplication", "name": "Mijonote", "applicationCategory": "LifestyleApplication", "operatingSystem": "iOS, Android, Web", "url": "https://tulliodisegni-art.github.io/Mijonote/", "description": "Le carnet de recettes de famille : photographiez une recette, elle est recopiée et rangée, puis imprimez votre livre.", "publisher": {"@id": "https://officinadisegni.fr/#org"}, "offers": {"@type": "Offer", "price": "0", "priceCurrency": "EUR"}},
-  {"@type": "SoftwareApplication", "name": "Cozy Spots", "applicationCategory": "TravelApplication", "operatingSystem": "iOS, Android, Web", "url": "https://tulliodisegni-art.github.io/The-good-food-list/", "description": "Plus de 800 bonnes adresses choisies à la main à Paris, triées par quartier et par envie.", "publisher": {"@id": "https://officinadisegni.fr/#org"}, "offers": {"@type": "Offer", "price": "0", "priceCurrency": "EUR"}},
+  {"@type": "SoftwareApplication", "name": "Cozy Spots", "applicationCategory": "TravelApplication", "operatingSystem": "iOS, Android, Web", "url": "https://tulliodisegni-art.github.io/The-good-food-list/", "description": "Près de 800 bonnes adresses choisies à la main à Paris, triées par quartier et par envie.", "publisher": {"@id": "https://officinadisegni.fr/#org"}, "offers": {"@type": "Offer", "price": "0", "priceCurrency": "EUR"}},
   {"@type": "SoftwareApplication", "name": "Jobolino", "applicationCategory": "BusinessApplication", "operatingSystem": "iOS, Android, Web", "url": "https://tulliodisegni-art.github.io/Jobello/", "description": "Suivre ses candidatures, ses relances et préparer CV et lettres pour décrocher un emploi.", "publisher": {"@id": "https://officinadisegni.fr/#org"}, "offers": {"@type": "Offer", "price": "0", "priceCurrency": "EUR"}}
  ]
 }
@@ -45,8 +45,16 @@
 body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",sans-serif;background:#faf7f2;color:#2b2622;line-height:1.6}
 main{max-width:760px;margin:0 auto;padding:40px 22px}
 .logo{display:block;width:min(340px,80%);height:auto;margin:0 0 18px}
-h1{font-size:1.7rem;line-height:1.25;margin:0 0 8px}
-.sous{color:#5c544c;margin:0 0 32px;font-size:1.05rem}
+h1{font-size:1.7rem;line-height:1.25;margin:0 0 10px}
+.sous{color:#5c544c;margin:0 0 20px;font-size:1.05rem}
+.hero{display:grid;gap:24px;margin-bottom:36px}
+.btn.btn-grand{font-size:1.08rem;padding:14px 24px;border-radius:12px}
+.preuve{font-size:.92rem;color:#5c544c;margin:14px 0 0}
+.hero-image{display:flex;justify-content:center;height:165px;overflow:hidden;border-bottom:1px solid #ece4d8}
+.hero-image img{width:112px;height:auto;flex:none;margin:30px -10px 0;align-self:flex-start}
+.hero-image img:nth-child(2){width:132px;margin-top:0;position:relative;z-index:1}
+.lien{font-weight:600}
+@media (min-width:720px){main{max-width:980px}.hero{grid-template-columns:1.1fr 1fr;align-items:center}h1{font-size:2rem}.hero-image{height:225px}.hero-image img{width:150px;margin:40px -12px 0}.hero-image img:nth-child(2){width:176px;margin-top:0}}
 .apps{display:grid;gap:14px;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));margin-bottom:40px}
 .app{background:#fff;border:1px solid #ece4d8;border-radius:14px;padding:18px}
 .app h2{font-size:1.15rem;margin:0 0 4px}
@@ -64,13 +72,24 @@ footer{font-size:.88rem;color:#5c544c;border-top:1px solid #ece4d8;padding-top:1
 <body>
 <main>
 <img class="logo" src="/logo.svg" alt="OFFICINA DISEGNI" width="870" height="120">
-<h1>Des applications qui vous simplifient la vie, créées à Vincennes</h1>
-<p class="sous">Garder les recettes de famille, trouver une bonne adresse, décrocher un emploi : une appli pour chacun.</p>
+<section class="hero">
+ <div class="hero-texte">
+  <h1>Rangez une recette en une photo. Trouvez où sortir ce soir à Paris, près de vous. Suivez toutes vos candidatures.</h1>
+  <p class="sous">Trois applis créées à Vincennes : Mijonote, Cozy Spots et Jobolino. Elles sont en test, gratuitement, avant leur sortie.</p>
+  <a class="btn btn-grand" href="/testeurs/">Tester les 3 applis</a>
+  <p class="preuve">Déjà près de 800 adresses à Paris dans Cozy Spots, choisies une par une.</p>
+ </div>
+ <div class="hero-image" aria-hidden="true">
+  <img src="/images/mijonote.webp" alt="" width="620" height="860">
+  <img src="/images/cozy-spots.webp" alt="" width="620" height="860">
+  <img src="/images/jobolino.webp" alt="" width="620" height="860">
+ </div>
+</section>
 
 <div class="apps">
- <div class="app"><h2>Mijonote</h2><p>Photographiez une recette, elle est recopiée et rangée dans votre carnet de famille. Vous pouvez même en faire un livre.</p><a class="btn" href="https://tulliodisegni-art.github.io/Mijonote/">Ouvrir Mijonote</a></div>
- <div class="app"><h2>Cozy Spots</h2><p>Plus de 800 bonnes adresses choisies à la main à Paris, triées par quartier et par envie.</p><a class="btn" href="https://tulliodisegni-art.github.io/The-good-food-list/">Ouvrir Cozy Spots</a></div>
- <div class="app"><h2>Jobolino</h2><p>Toutes vos candidatures et relances au même endroit, avec de l'aide pour le CV et la lettre.</p><a class="btn" href="https://tulliodisegni-art.github.io/Jobello/">Ouvrir Jobolino</a></div>
+ <div class="app"><h2>Mijonote</h2><p>Photographiez une recette, elle est recopiée et rangée dans votre carnet de famille. Vous pouvez même en faire un livre.</p><a class="lien" href="https://tulliodisegni-art.github.io/Mijonote/">Ouvrir Mijonote</a></div>
+ <div class="app"><h2>Cozy Spots</h2><p>Près de 800 bonnes adresses choisies à la main à Paris, triées par quartier et par envie.</p><a class="lien" href="https://tulliodisegni-art.github.io/The-good-food-list/">Ouvrir Cozy Spots</a></div>
+ <div class="app"><h2>Jobolino</h2><p>Toutes vos candidatures et relances au même endroit, avec de l'aide pour le CV et la lettre.</p><a class="lien" href="https://tulliodisegni-art.github.io/Jobello/">Ouvrir Jobolino</a></div>
 </div>
 
 <h3 id="questions">Questions fréquentes</h3>
