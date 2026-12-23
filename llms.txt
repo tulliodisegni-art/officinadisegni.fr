@@ -13,5 +13,5 @@
 - À quoi sert Mijonote ? Mijonote est un carnet de recettes de famille. On prend en photo une recette ou on colle un lien, et la recette est recopiée et rangée dans le carnet. Mijonote peut aussi mettre les recettes en page dans un PDF, prêt à faire imprimer.
 - À quoi sert Cozy Spots ? Cozy Spots rassemble les bonnes adresses où sortir (restaurants, cafés, bars), triées par quartier et par envie. On y trouve aujourd'hui près de 800 adresses à Paris, et la liste grandit ailleurs.
 - À quoi sert Jobolino ? Jobolino aide à chercher un emploi : toutes les candidatures et les relances au même endroit, et, avec la formule Coach, un CV et une lettre de motivation adaptés à chaque offre.
-- Les applications sont-elles gratuites ? Pendant la phase de test, rien n'est payant. Après le lancement, chaque application restera utilisable gratuitement. Des formules payantes facultatives sont prévues pour ceux qui veulent plus, par exemple Coach dans Jobolino.
+- Les applications sont-elles gratuites ? Pendant la phase de test, rien n'est payant. Ensuite, chaque application gardera une version gratuite, avec des limites, et proposera une formule payante facultative pour ceux qui veulent plus : Mijonote+ pour Mijonote, Coach pour Jobolino.
 - Comment contacter OFFICINA DISEGNI ? Par e-mail, à contact@officinadisegni.fr.
