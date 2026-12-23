@@ -4,7 +4,7 @@
 
 ## Applications
 - [Mijonote](https://tulliodisegni-art.github.io/Mijonote/) : carnet de recettes de famille. On photographie une recette, elle est recopiée et rangée ; on peut en faire un livre imprimé. iPhone, Android et web.
-- [Cozy Spots](https://tulliodisegni-art.github.io/The-good-food-list/) : plus de 800 bonnes adresses choisies à la main à Paris (restaurants, cafés, bars), triées par quartier et par envie. Liste des adresses : https://tulliodisegni-art.github.io/The-good-food-list/adresses/
+- [Cozy Spots](https://tulliodisegni-art.github.io/The-good-food-list/) : près de 800 bonnes adresses choisies à la main à Paris (restaurants, cafés, bars), triées par quartier et par envie. Liste des adresses : https://tulliodisegni-art.github.io/The-good-food-list/adresses/
 - [Jobolino](https://tulliodisegni-art.github.io/Jobello/) : suivi des candidatures et des relances, aide pour le CV et la lettre de motivation.
 
 ## Questions fréquentes
