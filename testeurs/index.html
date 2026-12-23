@@ -8,7 +8,7 @@
 <meta name="description" content="Cozy Spots, Mijonote et Jobolino en avant-première sur iPhone avec TestFlight, et sur Android.">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
-<meta name="theme-color" content="#faf7f2">
+<meta name="theme-color" content="#ECE4D6">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="fr_FR">
 <meta property="og:site_name" content="OFFICINA DISEGNI">
@@ -21,43 +21,51 @@
 <meta property="og:image:alt" content="Les logos de Cozy Spots, Mijonote et Jobolino">
 <meta name="twitter:card" content="summary_large_image">
 <style>
-body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",sans-serif;background:#faf7f2;color:#2b2622;line-height:1.5}
+@font-face{font-family:Marcellus;src:url(/polices/marcellus.woff2) format("woff2");font-display:swap}
+@font-face{font-family:Jost;font-weight:400;src:url(/polices/jost-400.woff2) format("woff2");font-display:swap}
+@font-face{font-family:Jost;font-weight:500 700;src:url(/polices/jost-500.woff2) format("woff2");font-display:swap}
+:root{--fond:#ECE4D6;--encre:#2A2421;--rouge:#9A3A2B;--rouge-fonce:#7f2f23;--or:#C7A46B;--gris:#5f554c}
+body{margin:0;font-family:Jost,system-ui,-apple-system,"Segoe UI",sans-serif;background:var(--fond);color:var(--encre);line-height:1.5}
 main{max-width:560px;margin:0 auto;padding:32px 20px 48px}
-h1{font-size:1.75rem;line-height:1.2;margin:0 0 6px}
-.sous{color:#5c544c;margin:0 0 28px}
-.etape{font-size:.8rem;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:#8a4b2a;margin:28px 0 10px}
-.carte{background:#fff;border:1px solid #ece4d8;border-radius:18px;padding:16px;display:flex;align-items:center;gap:14px;margin-bottom:12px}
-.carte img{width:64px;height:64px;border-radius:15px;flex:none}
-.carte div{flex:1;min-width:0}
-.carte h2{font-size:1.1rem;margin:0}
-.carte p{margin:2px 0 0;color:#5c544c;font-size:.92rem}
-.btn{display:inline-block;padding:11px 16px;border-radius:12px;background:#8a4b2a;color:#fff;text-decoration:none;font-weight:600;white-space:nowrap}
-.btn:active{background:#723c20}
-.tf{display:block;text-align:center;font-size:1.05rem;padding:15px;background:#1d6fe0}
-.tf:active{background:#1659b5}
-.note{background:#fff;border:1px solid #ece4d8;border-radius:18px;padding:16px;color:#4f4740}
-footer{font-size:.85rem;color:#5c544c;margin-top:36px;text-align:center}
-footer a{color:#8a4b2a}
+h1,h2{font-family:Marcellus,Georgia,serif;font-weight:400}
+h1{font-size:1.9rem;line-height:1.2;margin:0 0 6px}
+h2{font-size:1.3rem;margin:32px 0 10px}
+.sous{color:var(--gris);margin:0 0 20px}
+.appli{display:flex;align-items:center;gap:14px;padding:14px 0;border-top:1px solid var(--or)}
+.appli:last-of-type{border-bottom:1px solid var(--or)}
+.appli img{width:64px;height:64px;border-radius:15px;flex:none}
+.appli div{flex:1;min-width:0}
+.appli h3{font-family:Marcellus,Georgia,serif;font-weight:400;font-size:1.15rem;margin:0}
+.appli p{margin:2px 0 0;color:var(--gris);font-size:.92rem}
+.btn{display:inline-block;padding:11px 16px;border-radius:12px;background:var(--rouge);color:#fff;text-decoration:none;font-weight:500;white-space:nowrap}
+.btn:active,.btn:hover{background:var(--rouge-fonce)}
+.large{display:block;text-align:center;font-size:1.05rem;padding:15px}
+a{color:var(--rouge)}
+footer{font-size:.85rem;color:var(--gris);margin-top:40px;padding-top:16px;border-top:1px solid var(--or);text-align:center}
 </style>
 </head>
 <body>
 <main>
 <h1>Testez mes 3 applis</h1>
-<p class="sous">Merci de m'aider ! Elles sont en avant-première, vos retours comptent.</p>
+<p class="sous">Merci de m'aider ! Elles ne sont pas encore sorties, et vos retours m'aident à les finir.</p>
 
-<div class="etape">iPhone · Étape 1</div>
-<a class="btn tf" href="https://apps.apple.com/fr/app/testflight/id899247664">Installer TestFlight (App Store)</a>
-<p class="sous" style="margin:8px 0 0;font-size:.9rem">L'appli d'Apple qui permet d'installer les applis en test. Gratuite.</p>
+<h2>Sur iPhone, installez d'abord TestFlight</h2>
+<a class="btn large" href="https://apps.apple.com/fr/app/testflight/id899247664">Installer TestFlight (App Store)</a>
+<p class="sous" style="margin:8px 0 0;font-size:.9rem">L'appli gratuite d'Apple qui permet d'installer les applis en test.</p>
 
-<div class="etape">iPhone · Étape 2 : choisissez vos applis</div>
-<div class="carte"><img src="cozy-spots.png" alt=""><div><h2>Cozy Spots</h2><p>Les bonnes adresses où sortir, par quartier et par envie.</p></div><a class="btn" href="https://testflight.apple.com/join/BTxxB3RG">Installer</a></div>
-<div class="carte"><img src="mijonote.png" alt=""><div><h2>Mijonote</h2><p>Votre carnet de recettes : une photo d'une page de livre ou un lien suffit.</p></div><a class="btn" href="https://testflight.apple.com/join/tUrAsfUG">Installer</a></div>
-<div class="carte"><img src="jobolino.png" alt=""><div><h2>Jobolino</h2><p>Trouver un emploi : des offres à faire défiler, l'IA aide pour le CV et la lettre.</p></div><a class="btn" href="https://testflight.apple.com/join/GUCc6s51">Installer</a></div>
+<h2>Puis choisissez vos applis</h2>
+<div class="appli"><img src="cozy-spots.png" alt="" width="64" height="64"><div><h3>Cozy Spots</h3><p>Les bonnes adresses où sortir, par quartier et par envie.</p></div><a class="btn" href="https://testflight.apple.com/join/BTxxB3RG">Installer</a></div>
+<div class="appli"><img src="mijonote.png" alt="" width="64" height="64"><div><h3>Mijonote</h3><p>Votre carnet de recettes : une photo d'une page de livre ou un lien suffit.</p></div><a class="btn" href="https://testflight.apple.com/join/tUrAsfUG">Installer</a></div>
+<div class="appli"><img src="jobolino.png" alt="" width="64" height="64"><div><h3>Jobolino</h3><p>Trouver un emploi : des offres à faire défiler, l'IA aide pour le CV et la lettre.</p></div><a class="btn" href="https://testflight.apple.com/join/GUCc6s51">Installer</a></div>
 
-<div class="etape">Android</div>
-<div class="note">Envoyez-moi votre adresse Gmail à <a href="mailto:contact@officinadisegni.fr?subject=Tester%20sur%20Android">contact@officinadisegni.fr</a>, je vous ajoute et je vous renvoie le lien.</div>
+<h2>Sur Android</h2>
+<p>Envoyez-moi l'adresse Gmail de votre téléphone : je vous ajoute et je vous renvoie le lien.</p>
+<a class="btn large" href="mailto:contact@officinadisegni.fr?subject=Tester%20sur%20Android&amp;body=Mon%20adresse%20Gmail%20%3A%20">Tester sur Android</a>
 
-<footer>OFFICINA DISEGNI · <a href="/">officinadisegni.fr</a></footer>
+<h2>Donner votre avis</h2>
+<p>Un bug, une idée, quelque chose de pas clair ? Écrivez-moi à <a href="mailto:contact@officinadisegni.fr?subject=Mon%20avis%20sur%20les%20applis">contact@officinadisegni.fr</a>. Sur iPhone, vous pouvez aussi faire une capture d'écran dans l'appli : TestFlight propose de l'envoyer avec un commentaire.</p>
+
+<footer>OFFICINA DISEGNI, Tullio Disegni EI, SIRET 132 712 787 00010<br><a href="/">officinadisegni.fr</a>, <a href="/#mentions-legales">mentions légales</a>, <a href="/#donnees-personnelles">données personnelles</a></footer>
 </main>
 </body>
 </html>
