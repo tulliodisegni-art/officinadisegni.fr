@@ -34,6 +34,7 @@
    "address": {"@type": "PostalAddress", "streetAddress": "29 avenue Paul-Déroulède", "postalCode": "94300", "addressLocality": "Vincennes", "addressCountry": "FR"},
    "founder": {"@type": "Person", "name": "Tullio Disegni"}
   },
+  {"@type": "FAQPage", "@id": "https://officinadisegni.fr/#faq", "mainEntity": [{"@type": "Question", "name": "Qu'est-ce qu'OFFICINA DISEGNI ?", "acceptedAnswer": {"@type": "Answer", "text": "OFFICINA DISEGNI est une micro-entreprise de Vincennes, créée par Tullio Disegni. Elle conçoit trois applications : Mijonote, Cozy Spots et Jobolino."}}, {"@type": "Question", "name": "Les applications sont-elles sur l'App Store et Google Play ?", "acceptedAnswer": {"@type": "Answer", "text": "Pas encore. Les trois applications sont en phase de test : sur iPhone, on les installe avec TestFlight, l'appli de test d'Apple ; sur Android, l'accès se fait sur demande par e-mail. Sur le web, elles s'ouvrent pour l'instant sur invitation."}}, {"@type": "Question", "name": "À quoi sert Mijonote ?", "acceptedAnswer": {"@type": "Answer", "text": "Mijonote est un carnet de recettes de famille. On prend en photo une recette ou on colle un lien, et la recette est recopiée et rangée dans le carnet. On peut ensuite en faire un livre imprimé."}}, {"@type": "Question", "name": "À quoi sert Cozy Spots ?", "acceptedAnswer": {"@type": "Answer", "text": "Cozy Spots rassemble les bonnes adresses où sortir (restaurants, cafés, bars), triées par quartier et par envie. On y trouve aujourd'hui près de 800 adresses à Paris, et la liste grandit ailleurs."}}, {"@type": "Question", "name": "À quoi sert Jobolino ?", "acceptedAnswer": {"@type": "Answer", "text": "Jobolino aide à chercher un emploi : toutes les candidatures et les relances au même endroit, avec un CV et une lettre de motivation adaptés à chaque offre."}}, {"@type": "Question", "name": "Les applications sont-elles gratuites ?", "acceptedAnswer": {"@type": "Answer", "text": "Pendant la phase de test, rien n'est payant. Après le lancement, chaque application restera utilisable gratuitement. Des formules payantes facultatives sont prévues pour ceux qui veulent plus, par exemple Coach dans Jobolino."}}, {"@type": "Question", "name": "Comment contacter OFFICINA DISEGNI ?", "acceptedAnswer": {"@type": "Answer", "text": "Par e-mail, à contact@officinadisegni.fr."}}]},
   {"@type": "SoftwareApplication", "name": "Mijonote", "applicationCategory": "LifestyleApplication", "operatingSystem": "iOS, Android, Web", "url": "https://tulliodisegni-art.github.io/Mijonote/", "description": "Le carnet de recettes de famille : photographiez une recette, elle est recopiée et rangée, puis imprimez votre livre.", "publisher": {"@id": "https://officinadisegni.fr/#org"}, "offers": {"@type": "Offer", "price": "0", "priceCurrency": "EUR"}},
   {"@type": "SoftwareApplication", "name": "Cozy Spots", "applicationCategory": "TravelApplication", "operatingSystem": "iOS, Android, Web", "url": "https://tulliodisegni-art.github.io/The-good-food-list/", "description": "Plus de 800 bonnes adresses choisies à la main à Paris, triées par quartier et par envie.", "publisher": {"@id": "https://officinadisegni.fr/#org"}, "offers": {"@type": "Offer", "price": "0", "priceCurrency": "EUR"}},
   {"@type": "SoftwareApplication", "name": "Jobolino", "applicationCategory": "BusinessApplication", "operatingSystem": "iOS, Android, Web", "url": "https://tulliodisegni-art.github.io/Jobello/", "description": "Suivre ses candidatures, ses relances et préparer CV et lettres pour décrocher un emploi.", "publisher": {"@id": "https://officinadisegni.fr/#org"}, "offers": {"@type": "Offer", "price": "0", "priceCurrency": "EUR"}}
@@ -54,6 +55,9 @@ h1{font-size:1.7rem;line-height:1.25;margin:0 0 8px}
 .btn:hover{background:#723c20}
 a{color:#8a4b2a}
 h3{margin-top:36px}
+.faq details{background:#fff;border:1px solid #ece4d8;border-radius:12px;padding:12px 16px;margin-bottom:8px}
+.faq summary{cursor:pointer;font-weight:600}
+.faq details p{margin:8px 0 0;color:#4f4740}
 footer{font-size:.88rem;color:#5c544c;border-top:1px solid #ece4d8;padding-top:18px;margin-top:40px}
 </style>
 </head>
@@ -67,6 +71,17 @@ footer{font-size:.88rem;color:#5c544c;border-top:1px solid #ece4d8;padding-top:1
  <div class="app"><h2>Mijonote</h2><p>Photographiez une recette, elle est recopiée et rangée dans votre carnet de famille. Vous pouvez même en faire un livre.</p><a class="btn" href="https://tulliodisegni-art.github.io/Mijonote/">Ouvrir Mijonote</a></div>
  <div class="app"><h2>Cozy Spots</h2><p>Plus de 800 bonnes adresses choisies à la main à Paris, triées par quartier et par envie.</p><a class="btn" href="https://tulliodisegni-art.github.io/The-good-food-list/">Ouvrir Cozy Spots</a></div>
  <div class="app"><h2>Jobolino</h2><p>Toutes vos candidatures et relances au même endroit, avec de l'aide pour le CV et la lettre.</p><a class="btn" href="https://tulliodisegni-art.github.io/Jobello/">Ouvrir Jobolino</a></div>
+</div>
+
+<h3 id="questions">Questions fréquentes</h3>
+<div class="faq">
+ <details><summary>Qu'est-ce qu'OFFICINA DISEGNI ?</summary><p>OFFICINA DISEGNI est une micro-entreprise de Vincennes, créée par Tullio Disegni. Elle conçoit trois applications : Mijonote, Cozy Spots et Jobolino.</p></details>
+ <details><summary>Les applications sont-elles sur l'App Store et Google Play ?</summary><p>Pas encore. Les trois applications sont en phase de test : sur iPhone, on les installe avec TestFlight, l'appli de test d'Apple ; sur Android, l'accès se fait sur demande par e-mail. Sur le web, elles s'ouvrent pour l'instant sur invitation.</p></details>
+ <details><summary>À quoi sert Mijonote ?</summary><p>Mijonote est un carnet de recettes de famille. On prend en photo une recette ou on colle un lien, et la recette est recopiée et rangée dans le carnet. On peut ensuite en faire un livre imprimé.</p></details>
+ <details><summary>À quoi sert Cozy Spots ?</summary><p>Cozy Spots rassemble les bonnes adresses où sortir (restaurants, cafés, bars), triées par quartier et par envie. On y trouve aujourd'hui près de 800 adresses à Paris, et la liste grandit ailleurs.</p></details>
+ <details><summary>À quoi sert Jobolino ?</summary><p>Jobolino aide à chercher un emploi : toutes les candidatures et les relances au même endroit, avec un CV et une lettre de motivation adaptés à chaque offre.</p></details>
+ <details><summary>Les applications sont-elles gratuites ?</summary><p>Pendant la phase de test, rien n'est payant. Après le lancement, chaque application restera utilisable gratuitement. Des formules payantes facultatives sont prévues pour ceux qui veulent plus, par exemple Coach dans Jobolino.</p></details>
+ <details><summary>Comment contacter OFFICINA DISEGNI ?</summary><p>Par e-mail, à contact@officinadisegni.fr.</p></details>
 </div>
 
 <h3>Contact</h3>
