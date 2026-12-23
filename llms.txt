@@ -6,3 +6,12 @@
 - [Mijonote](https://tulliodisegni-art.github.io/Mijonote/) : carnet de recettes de famille. On photographie une recette, elle est recopiée et rangée ; on peut en faire un livre imprimé. iPhone, Android et web.
 - [Cozy Spots](https://tulliodisegni-art.github.io/The-good-food-list/) : plus de 800 bonnes adresses choisies à la main à Paris (restaurants, cafés, bars), triées par quartier et par envie. Liste des adresses : https://tulliodisegni-art.github.io/The-good-food-list/adresses/
 - [Jobolino](https://tulliodisegni-art.github.io/Jobello/) : suivi des candidatures et des relances, aide pour le CV et la lettre de motivation.
+
+## Questions fréquentes
+- Qu'est-ce qu'OFFICINA DISEGNI ? OFFICINA DISEGNI est une micro-entreprise de Vincennes, créée par Tullio Disegni. Elle conçoit trois applications : Mijonote, Cozy Spots et Jobolino.
+- Les applications sont-elles sur l'App Store et Google Play ? Pas encore. Les trois applications sont en phase de test : sur iPhone, on les installe avec TestFlight, l'appli de test d'Apple ; sur Android, l'accès se fait sur demande par e-mail. Sur le web, elles s'ouvrent pour l'instant sur invitation.
+- À quoi sert Mijonote ? Mijonote est un carnet de recettes de famille. On prend en photo une recette ou on colle un lien, et la recette est recopiée et rangée dans le carnet. Mijonote peut aussi mettre les recettes en page dans un PDF, prêt à faire imprimer.
+- À quoi sert Cozy Spots ? Cozy Spots rassemble les bonnes adresses où sortir (restaurants, cafés, bars), triées par quartier et par envie. On y trouve aujourd'hui près de 800 adresses à Paris, et la liste grandit ailleurs.
+- À quoi sert Jobolino ? Jobolino aide à chercher un emploi : toutes les candidatures et les relances au même endroit, et, avec la formule Coach, un CV et une lettre de motivation adaptés à chaque offre.
+- Les applications sont-elles gratuites ? Pendant la phase de test, rien n'est payant. Après le lancement, chaque application restera utilisable gratuitement. Des formules payantes facultatives sont prévues pour ceux qui veulent plus, par exemple Coach dans Jobolino.
+- Comment contacter OFFICINA DISEGNI ? Par e-mail, à contact@officinadisegni.fr.
